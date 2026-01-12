@@ -1,0 +1,197 @@
+<!-- Navigation Section -->
+<nav class="navbar navbar-expand-sm bg-primary navbar-dark">
+  <div class="container">
+    <a class="navbar-brand text-uppercase" href="#">Adonis Gym</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#packages">Packages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#faq">FAQ</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Modal Section -->
+<div class="modal fade" id="booking-modal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="bookingModalLabel">Client Information</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter your name">
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter your email">
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Carousel Section -->
+ <section class="mb-5">
+    <div id="gymCarousel" class="carousel slide" data-bs-ride="carousel">
+         <div class="carousel-inner">
+    <div class="carousel-item active c-item">
+      <img src="/gym1.jpg" class="d-block w-100 c-img" alt="Gym Image 1">
+      <div class="carousel-caption top-0 mt-4">
+        <h1 class="display-1 fw-bolder text-capitalize">Welcome to Adonis Gym</h1>
+        <p class="fs-3 mt-5 text-uppercase">Your fitness journey starts here.</p>
+         <button class="btn btn-primary px-4 py-2 fs-5 mt-3" data-bs-toggle="modal" data-bs-target="#booking-modal">Enter Now</button>
+      </div>
+    </div>
+    <div class="carousel-item c-item">
+      <img src="/gym2.jpg" class="d-block w-100 c-img" alt="Gym Image 2">
+      <div class="carousel-caption top-0 mt-4">
+        <h1 class="display-1 fw-bolder text-capitalize">State-of-the-Art Equipment</h1>
+        <p class="fs-3 mt-5 text-uppercase">Train with the best gear available.</p>
+      </div>
+    </div>
+    <div class="carousel-item c-item">
+      <img src="/gym3.jpg" class="d-block w-100 c-img" alt="Gym Image 3">
+      <div class="carousel-caption top-0 mt-4">
+        <h1 class="display-1 fw-bolder text-capitalize">Join Our Community</h1>
+        <p class="fs-3 mt-5 text-uppercase">Be part of a supportive fitness family.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#gymCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#gymCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+ </section>
+
+
+  <!-- Overview Section -->
+   <section>
+    <div class="container my-5">
+      <div class="row text-center">
+        <div class="col-md-4">
+          <i class="bi bi-speedometer2 display-4 text-primary"></i>
+          <h3 class="my-3">Modern Equipment</h3>
+          <p>Our gym is equipped with the latest fitness machines to help you achieve your goals efficiently.</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-people-fill display-4 text-primary"></i>
+          <h3 class="my-3">Expert Trainers</h3>
+          <p>Our certified trainers are here to guide and motivate you every step of the way.</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-heart-pulse-fill display-4 text-primary"></i>
+          <h3 class="my-3">Personalized Programs</h3>
+          <p>We offer customized workout plans tailored to your individual fitness needs.</p>
+        </div>
+      </div>
+    </div>
+   </section>
+
+   <!-- Packages Section -->
+    <section id="packages" class="bg-light pt-5">
+     <div class="container">
+        <h2 class="text-center mb-4">Membership Packages</h2>
+        <div class="row">
+          <div class="col-lg">
+             <div class="card mb-4 shadow-sm">
+                <div class="card-body">
+                  <h5 class="card-title">Basic Package</h5>
+                  <p class="card-text">Access to gym equipment during staffed hours.</p>
+                    <h6 class="card-price">$20/month</h6>
+                    <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#booking-modal">Choose Plan</button>
+                </div>
+                </div>
+            </div>
+            <div class="col-lg">
+                 <div class="card mb-4 shadow-sm">
+                    <div class="card-body">
+                    <h5 class="card-title">Standard Package</h5>
+                    <p class="card-text">Includes Basic Package plus group classes and standard sessions.</p>
+                    <h6 class="card-price">$40/month</h6>
+                    <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#booking-modal">Choose Plan</button>
+                </div>
+                </div>
+            </div>
+            <div class="col-lg">
+                 <div class="card mb-4 shadow-sm">
+                    <div class="card-body">
+                    <h5 class="card-title">Premium Package</h5>
+                    <p class="card-text">All Standard benefits plus personal training sessions.</p>
+                    <h6 class="card-price">$70/month</h6>
+                    <button class="btn btn-primary mt-3" data-bs-toggle="modal" data-bs-target="#booking-modal">Choose Plan</button>
+                </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+<!-- Accordion/FAQ Section -->
+<section id="faq" class="my-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            What are the gym's operating hours?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Our gym is open from 5:00 AM to 11:00 PM Monday through Friday, and from 7:00 AM to 9:00 PM on weekends.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            Do you offer personal training sessions?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Yes, we offer personal training sessions as part of our Premium Package. You can also book individual sessions with our trainers.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+            Are there any group classes available?
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Yes, we offer a variety of group classes including yoga, spinning, and HIIT. Group classes are included in the Standard and Premium Packages.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer Section -->
+<footer class="bg-primary text-white text-center py-3">
+  <div class="container">
+    <p class="mb-0">&copy; 2026 Adonis Gym. All rights reserved.</p>
+  </div>
+</footer>
+
